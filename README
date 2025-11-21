@@ -1,0 +1,18 @@
+
+1) Executar o comando "npm install" para instalar as dependêcias.
+
+2) Executar o comando "npm run mocks" para rodar o mocks.
+
+
+curl --location 'http://localhost:3100/init-payment' \
+--header 'Content-Type: application/json' \
+--data '{
+    "money": {
+        "amount": 3452,
+        "currency": "BRL"
+    },
+    "payment_method": "pay-pal",
+    "product_id": "uuid"
+}'
+
+

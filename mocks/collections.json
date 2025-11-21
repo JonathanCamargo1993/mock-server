@@ -1,0 +1,10 @@
+[
+  {
+    "id": "post-payment",
+    "routes": ["create-payment:default"]
+  },
+  {
+    "id": "get-payment",
+    "routes": ["get-payment:default"]
+  }
+]

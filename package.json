@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "mocks": "mocks-server"
+  },
+  "devDependencies": {
+    "@mocks-server/main": "^4.1.0",
+    "install": "^0.13.0",
+    "npm": "^11.6.3",
+    "uuid": "^13.0.0"
+  }
+}
